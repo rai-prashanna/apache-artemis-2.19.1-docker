@@ -328,9 +328,10 @@ under the License.
 
       <cluster-user>artemis-ha</cluster-user>
       <cluster-password>zm^vZ^z%8p2Yrko9</cluster-password>
+      <!-- <cluster-password>${ENV.ARTEMIS_CLUSTER_PASSWORD}</cluster-password> -->
 
       <connectors>
-         <connector name="self">tcp://artemis-backup:61616</connector>
+         <connector name="self">tcp://localhost:61616</connector>
          <connector name="peer">tcp://mycontainer:61616</connector>
       </connectors>
 
